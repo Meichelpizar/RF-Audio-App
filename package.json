@@ -1,0 +1,11 @@
+{
+  "name": "rf-audio-booking-system",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,magenta \"npm run dev --workspace rf-audio-backend\" \"npm run dev --workspace rf-audio-frontend\"",
+    "build": "npm run build --workspace rf-audio-frontend && npm run build --workspace rf-audio-backend"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
